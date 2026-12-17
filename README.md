@@ -108,7 +108,9 @@ npm install
 npm run og
 ```
 
-脚本会渲染 [`scripts/og-card.html`](scripts/og-card.html) 并覆盖 [`assets/img/og-cover.png`](assets/img/og-cover.png)。默认调用本机 Microsoft Edge；没有 Edge 时可设置 `PW_CHANNEL=chrome` 或先 `npx playwright install chromium` 再设置 `PW_CHANNEL=chromium`。
+脚本会渲染 [`scripts/og-card.html`](scripts/og-card.html) 并覆盖 [`assets/img/og-cover.png`](assets/img/og-cover.png)。Windows 下默认调用本机 Microsoft Edge；其它系统需要先 `npx playwright install chromium`（或设置 `PW_CHANNEL=chrome` 使用本机 Chrome）。
+
+> `npm run og` 只是**本机设计工具**，不是部署步骤。封面图已经提交在仓库中；在 Cloudflare 构建环境里该脚本会自动跳过，请不要把它设为 Cloudflare 的构建命令。
 
 ---
 
@@ -131,11 +133,14 @@ npm run og
 │  └─ img/                    favicon.svg、og-cover.png
 ├─ scripts/
 │  ├─ serve.mjs               零依赖本地静态服务器
+│  ├─ build.mjs               复制公开文件到 dist/ 的静态构建脚本
 │  ├─ build-og.mjs            社交封面导出脚本
 │  └─ og-card.html            封面画板
 ├─ tests/site.spec.js         Playwright 端到端与无障碍测试
 ├─ playwright.config.mjs
+├─ wrangler.jsonc             Cloudflare Workers 静态资源与构建配置
 ├─ robots.txt / sitemap.xml
+├─ dist/                      npm run build 的产物（已忽略，不提交）
 └─ .nojekyll                  GitHub Pages 跳过 Jekyll 处理
 ```
 
@@ -143,7 +148,7 @@ npm run og
 
 ## 测试
 
-跑测试与生成封面图需要 Node.js 22.12 或更新版本（当前 Playwright / axe 版本的要求；只预览网站仍只需要 Node.js 18+）。
+跑测试、生成封面图或本地使用 Wrangler 需要 Node.js 22.19 或更新版本（当前依赖的要求；只预览网站仍只需要 Node.js 18+）。
 
 ```bash
 npm install
@@ -164,6 +169,46 @@ npm test
 - axe WCAG 2.0/2.1/2.2 A/AA 自动检查（核心页面状态）
 
 可选环境变量：`PW_CHANNEL=chrome`、`PW_CHANNEL=chromium`；`TEST_PORT=4174` 可换测试端口。测试截图、报告和失败追踪默认写入已忽略的 `test-results/`、`playwright-report/`。
+
+---
+
+## 部署到 Cloudflare Workers
+
+网站是纯静态文件，Cloudflare 用 **Workers Static Assets** 托管即可。项目已准备好 [`wrangler.jsonc`](wrangler.jsonc)、[`scripts/build.mjs`](scripts/build.mjs) 和 `wrangler` 依赖：`npm run build` 会把公开文件复制到 `dist/`，再由 `wrangler deploy` 上传。
+
+### 在 Cloudflare 控制台修改一次设置
+
+你截图里的项目是 Worker `sparkling-rain-9635`。进入它的 **Settings → Build**，把设置改为：
+
+| 设置项 | 应填写的值 |
+| --- | --- |
+| Build command（构建命令） | `npm run build` |
+| Deploy command（部署命令） | `npx wrangler deploy`（或 `npm run deploy`） |
+| Root directory（根目录） | 留空（仓库根目录） |
+| Production branch（生产分支） | `main` |
+
+保存后点 **Retry deployment**，或推送一个新提交都会触发部署。
+
+> **重要：** 不要把构建命令写成 `npm run og`。它是在本机生成社交分享封面的 Playwright 截图脚本，默认依赖 Edge 浏览器；Cloudflare 的 Linux 构建机并没有 Edge，所以会报 `Chromium distribution 'msedge' is not found at /opt/microsoft/msedge/msedge`。封面已经随仓库提交，部署时完全不需要重新生成。
+
+几点说明：
+
+- [`wrangler.jsonc`](wrangler.jsonc) 里的 Worker 名称是截图中的 `sparkling-rain-9635`。如果你在 Cloudflare 给 Worker 改了名字，请同步修改这里的 `name`。
+- `wrangler.jsonc` 还配置了 `build.command`，因此 `npx wrangler deploy` 时 Wrangler 会再执行一次 `npm run build`。即使控制台的 Build command 留空，`dist/` 也会被正确生成；重复执行构建脚本没有副作用。
+- 本地可以用 `npm run build` 检查产物，它会输出类似 `Built static site -> dist/ (… files, … MB)`；`dist/` 已被 `.gitignore` 忽略，不需要提交。
+- 如果你用的是 **Cloudflare Pages** 而不是 Workers：Build command 填 `npm run build`，Build output directory 填 `dist`。
+- 绑定新的正式域名后，记得把 `index.html` 里的 `canonical`、`og:url`、`og:image`、`twitter:image`，以及 `sitemap.xml`、`robots.txt` 里的 GitHub Pages 地址改成正式域名。
+
+### 本地手动部署（可选）
+
+已登录 Cloudflare 的电脑上也可以直接运行：
+
+```bash
+npx wrangler login
+npm run deploy
+```
+
+这样不依赖 Cloudflare 的 Git 构建，但以后每次改完页面都要在本地执行一次 `npm run deploy`。本项目当前的自动部署仍是 GitHub 集成方式。
 
 ---
 

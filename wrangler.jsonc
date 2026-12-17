@@ -1,0 +1,19 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+
+  // Keep this equal to the existing Worker name in the Cloudflare dashboard.
+  // If you rename the Worker, update this value as well.
+  "name": "sparkling-rain-9635",
+  "compatibility_date": "2026-12-17",
+
+  // The site is static: runtime files come from dist/ (created by `npm run build`).
+  "assets": {
+    "directory": "./dist"
+  },
+
+  // Runs during `wrangler deploy` as well, so the deploy also works if the
+  // dashboard build command is empty or not configured yet.
+  "build": {
+    "command": "npm run build"
+  }
+}

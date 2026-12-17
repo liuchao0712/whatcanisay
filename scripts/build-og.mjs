@@ -7,6 +7,13 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const port = Number(process.env.OG_PORT || 4188);
 const origin = `http://127.0.0.1:${port}`;
 
+// OG artwork is a local design tool, not a deployment step. The generated cover
+// is committed at assets/img/og-cover.png, so skip browser rendering in CI.
+if (process.env.WORKERS_CI === '1' || process.env.CF_PAGES === '1') {
+  process.stdout.write('Cloudflare build detected: skipping local OG cover rendering (assets/img/og-cover.png is already committed).\n');
+  process.exit(0);
+}
+
 const server = spawn(process.execPath, [path.join(root, 'scripts', 'serve.mjs'), String(port)], {
   cwd: root,
   stdio: 'ignore',
@@ -27,7 +34,8 @@ try {
   }
   if (!ready) throw new Error('Could not start the local preview server for the OG image.');
 
-  browser = await chromium.launch({ channel: process.env.PW_CHANNEL || 'msedge', headless: true });
+  const channel = process.env.PW_CHANNEL || (process.platform === 'win32' ? 'msedge' : undefined);
+  browser = await chromium.launch({ channel, headless: true });
   const page = await browser.newPage({
     viewport: { width: 1200, height: 630 },
     deviceScaleFactor: 1,

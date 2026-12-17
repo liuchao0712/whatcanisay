@@ -6,11 +6,14 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "deploy": "wrangler deploy",
     "test": "playwright test",
     "og": "node scripts/build-og.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.2",
-    "@playwright/test": "^1.66.0"
+    "@playwright/test": "^1.66.0",
+    "wrangler": "^4.175.0"
   }
 }
