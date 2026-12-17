@@ -1,0 +1,16 @@
+{
+  "name": "liuchao-whatcanisay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A warm, playful and interactive personal homepage — built with vanilla HTML, CSS and JavaScript.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "playwright test",
+    "og": "node scripts/build-og.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.66.0"
+  }
+}

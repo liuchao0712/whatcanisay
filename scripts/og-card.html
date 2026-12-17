@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>OG cover — 刘超 Liu Chao</title>
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #f3efe5; }
+    body { font-family: "Manrope Variable", "Microsoft YaHei", sans-serif; color: #161512; }
+    .og {
+      position: relative;
+      width: 1200px;
+      height: 630px;
+      padding: 34px 56px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      isolation: isolate;
+      background:
+        radial-gradient(60% 70% at 84% 46%, rgba(255, 91, 54, 0.16), transparent 70%),
+        #f3efe5;
+    }
+    .og::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background-image:
+        linear-gradient(to right, rgba(22, 21, 18, 0.1) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(22, 21, 18, 0.08) 1px, transparent 1px);
+      background-size: 200px 100%, 100% 90px;
+      opacity: 0.7;
+      -webkit-mask-image: linear-gradient(to bottom, #000, transparent 94%);
+      mask-image: linear-gradient(to bottom, #000, transparent 94%);
+    }
+    .og::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 20;
+      pointer-events: none;
+      opacity: 0.16;
+      mix-blend-mode: soft-light;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.72'/%3E%3C/svg%3E");
+    }
+    .og__head { display: flex; align-items: center; gap: 14px; height: 42px; }
+    .og__brand { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-size: 35px; line-height: 1; letter-spacing: -0.04em; }
+    .og__brand span { color: #ec4821; }
+    .og__name { padding-left: 14px; border-left: 1px solid rgba(22, 21, 18, 0.22); font-family: "JetBrains Mono Variable", Consolas, monospace; font-size: 11px; letter-spacing: 0.09em; color: #625d54; }
+    .og__edition { margin-left: auto; font-family: "JetBrains Mono Variable", Consolas, monospace; font-size: 10.5px; letter-spacing: 0.1em; color: #625d54; }
+    .og__main { display: flex; flex: 1; align-items: center; }
+    .og__copy { position: relative; z-index: 4; width: 770px; padding-top: 4px; }
+    .og__kicker { display: flex; align-items: center; gap: 9px; margin: 0 0 15px; font-family: "JetBrains Mono Variable", Consolas, monospace; font-size: 11px; font-weight: 550; letter-spacing: 0.08em; text-transform: uppercase; }
+    .og__kicker i { width: 7px; height: 7px; border-radius: 50%; background: #1e9c66; box-shadow: 0 0 0 4px rgba(30, 156, 102, 0.14); }
+    .og__kicker span { margin-left: 3px; font-family: "Manrope Variable", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 0.05em; color: #625d54; }
+    h1 { margin: 0; font-family: "Noto Serif SC Variable", "SimSun", serif; font-size: 88px; font-weight: 900; line-height: 1.06; letter-spacing: -0.06em; }
+    h1 .accent { position: relative; display: inline-block; color: #ec4821; }
+    h1 .accent svg { position: absolute; left: 1%; bottom: -9px; width: 98%; height: 16px; overflow: visible; }
+    h1 .accent path { fill: none; stroke: #ff5b36; stroke-width: 3.5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+    h1 .outline { color: transparent; -webkit-text-stroke: 1.6px #161512; }
+    h1 .dot { color: #ec4821; }
+    .og__lead { margin: 23px 0 0; color: #514c44; font-size: 19px; font-weight: 500; line-height: 1.8; letter-spacing: 0.005em; }
+    .og__meta { display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 700px; margin-top: 20px; padding-top: 13px; border-top: 1px solid rgba(22, 21, 18, 0.2); font-family: "JetBrains Mono Variable", Consolas, monospace; font-size: 9.5px; font-weight: 500; letter-spacing: 0.075em; color: #625d54; text-transform: uppercase; }
+    .og__meta strong { color: #161512; font-weight: 600; }
+
+    .og__art { position: absolute; z-index: 2; right: 34px; top: 100px; width: 386px; height: 460px; }
+    .og__arc { position: absolute; left: -14px; top: 75px; width: 245px; height: 245px; border: 24px solid #2d4bff; border-left-color: transparent; border-bottom-color: transparent; border-radius: 50%; transform: rotate(-28deg); }
+    .og__ring { position: absolute; left: -11px; top: 16px; width: 385px; height: 385px; border: 1px dashed rgba(22, 21, 18, 0.35); border-radius: 50%; }
+    .og__ring::before { content: ""; position: absolute; left: 51px; top: 57px; width: 11px; height: 11px; border-radius: 50%; background: #161512; }
+    .og__ring::after { content: ""; position: absolute; right: 41px; bottom: 76px; width: 11px; height: 11px; border-radius: 50%; background: #ff5b36; }
+    .og__orb {
+      position: absolute;
+      left: 38px; top: 47px;
+      width: 286px; height: 286px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      border-radius: 50%;
+      background: radial-gradient(circle at 31% 27%, #ffd2a6 0%, #ff9d62 12%, #ff6c3e 35%, #ff4f2a 57%, #c92c16 100%);
+      box-shadow: inset -26px -38px 68px rgba(95, 18, 6, 0.38), inset 15px 18px 35px rgba(255, 224, 185, 0.22), 0 30px 70px rgba(196, 51, 19, 0.28);
+    }
+    .og__orb::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background-image: radial-gradient(rgba(22, 21, 18, 0.3) 0.65px, transparent 0.8px);
+      background-size: 6px 6px;
+      opacity: 0.38;
+      mix-blend-mode: multiply;
+    }
+    .og__no { position: absolute; left: 43px; top: 42px; font-family: "JetBrains Mono Variable", Consolas, monospace; font-size: 8.5px; letter-spacing: 0.07em; color: rgba(255, 244, 228, 0.86); }
+    .og__orbtext { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; margin: 0 0 43px 35px; color: #fff4e4; line-height: 0.8; transform: rotate(-8deg); text-shadow: 0 5px 20px rgba(103, 22, 4, 0.22); }
+    .og__orbtext small { margin-left: 8px; font-family: "JetBrains Mono Variable", Consolas, monospace; font-size: 11px; font-weight: 550; letter-spacing: 0.28em; line-height: 1.4; }
+    .og__orbtext em { font-family: "Instrument Serif", Georgia, serif; font-size: 88px; font-style: italic; font-weight: 400; letter-spacing: -0.045em; line-height: 0.8; white-space: nowrap; }
+    .og__sticker { position: absolute; z-index: 4; left: -15px; top: 24px; padding: 9px 13px; border-radius: 7px; background: #d7ff4a; color: #161512; font-family: "JetBrains Mono Variable", Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.07em; box-shadow: 4px 5px 0 #161512; transform: rotate(-7deg); }
+    .og__badge { position: absolute; z-index: 4; right: -3px; top: 0; width: 100px; height: 100px; display: grid; place-items: center; border-radius: 50%; background: #161512; color: #f3eee3; box-shadow: 0 12px 30px rgba(22, 21, 18, 0.2); }
+    .og__badge svg { width: 100%; height: 100%; }
+    .og__badge text { font-family: "JetBrains Mono Variable", Consolas, monospace; font-size: 8.1px; font-weight: 500; letter-spacing: 0.6px; fill: currentColor; }
+    .og__badge .arrow { position: absolute; width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .og__note { position: absolute; z-index: 4; left: 0; bottom: 7px; display: flex; align-items: center; gap: 10px; padding: 11px 14px; border: 1px solid rgba(22, 21, 18, 0.15); border-radius: 13px; background: #faf7ef; box-shadow: 0 18px 44px rgba(22, 21, 18, 0.15); transform: rotate(-2deg); }
+    .og__note i { width: 9px; height: 9px; border-radius: 50%; background: #ff5b36; box-shadow: 0 0 0 4px rgba(255, 91, 54, 0.17); }
+    .og__note span { display: flex; flex-direction: column; gap: 1px; }
+    .og__note small { font-family: "JetBrains Mono Variable", Consolas, monospace; font-size: 7.5px; letter-spacing: 0.05em; color: #625d54; }
+    .og__note strong { font-size: 12px; font-weight: 700; line-height: 1.4; }
+    .og__foot { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 12px; border-top: 1px solid rgba(22, 21, 18, 0.22); font-family: "JetBrains Mono Variable", Consolas, monospace; font-size: 10px; font-weight: 500; letter-spacing: 0.07em; color: #625d54; text-transform: uppercase; }
+    .og__foot span:last-child { text-transform: none; letter-spacing: 0.06em; }
+  </style>
+</head>
+<body>
+  <article class="og">
+    <header class="og__head">
+      <span class="og__brand">LC<span>.</span></span>
+      <span class="og__name">刘超 / LIU CHAO</span>
+      <span class="og__edition">PORTFOLIO / 2026 — VOL. 01</span>
+    </header>
+
+    <div class="og__main">
+      <div class="og__copy">
+        <p class="og__kicker"><i></i> HELLO, I'M LIUCHAO <span>你好，我是刘超</span></p>
+        <h1>把想法，<br>做成<span class="accent">有回响<svg viewBox="0 0 240 18" preserveAspectRatio="none"><path d="M3 12C38 3 63 15 98 10S152 3 184 10s39 2 53-3"/></svg></span><br><span class="outline">的</span>数字体验<span class="dot">。</span></h1>
+        <p class="og__lead">用代码、设计与一点点玩心，<br>把好奇心做成可以玩的互动实验。</p>
+        <div class="og__meta"><span><strong>3 PLAYABLE EXPERIMENTS</strong> / FLOW · SPECTRUM · TYPE SPACE</span><span>保持好奇，继续创造。</span></div>
+      </div>
+
+      <div class="og__art" aria-hidden="true">
+        <span class="og__arc"></span>
+        <span class="og__ring"></span>
+        <div class="og__orb">
+          <span class="og__no">NO. 001 / EST. ∞</span>
+          <div class="og__orbtext"><small>STAY</small><em>curious.</em></div>
+        </div>
+        <span class="og__sticker">HELLO, WORLD!</span>
+        <div class="og__badge">
+          <svg viewBox="0 0 130 130">
+            <defs><path id="og-badge-circle" d="M65,65 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+            <text><textPath href="#og-badge-circle" startOffset="0">OPEN TO NEW IDEAS • SAY HELLO • STAY CURIOUS • </textPath></text>
+          </svg>
+          <svg class="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </div>
+        <div class="og__note"><i></i><span><small>正在探索 / EXPLORING</small><strong>AI × 创意表达</strong></span></div>
+      </div>
+    </div>
+
+    <footer class="og__foot">
+      <span>liuchao0712.github.io/whatcanisay/</span>
+      <span>DESIGNED &amp; BUILT WITH CURIOSITY — 刘超</span>
+    </footer>
+  </article>
+</body>
+</html>

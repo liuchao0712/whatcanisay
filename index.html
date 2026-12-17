@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>刘超 Liu Chao｜把好奇心做成作品</title>
+  <meta name="description" content="刘超的个人主页：一个用代码、设计与玩心，把好奇心做成互动实验的地方。来看看心流、色谱与字间，也欢迎一起做点有意思的事。">
+  <meta name="author" content="刘超 Liu Chao">
+  <meta name="theme-color" content="#f3efe5">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://liuchao0712.github.io/whatcanisay/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="刘超 Liu Chao">
+  <meta property="og:title" content="刘超 Liu Chao｜把好奇心做成作品">
+  <meta property="og:description" content="一个用代码、设计与玩心做成的个人主页，里面藏着三个可以亲手玩的互动实验。">
+  <meta property="og:url" content="https://liuchao0712.github.io/whatcanisay/">
+  <meta property="og:image" content="https://liuchao0712.github.io/whatcanisay/assets/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="暖纸色背景上写着「把想法，做成有回响的数字体验」，右侧是一颗写着 stay curious 的橙色星球。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="刘超 Liu Chao｜把好奇心做成作品">
+  <meta name="twitter:description" content="一个用代码、设计与玩心做成的个人主页，里面藏着三个可以亲手玩的互动实验。">
+  <meta name="twitter:image" content="https://liuchao0712.github.io/whatcanisay/assets/img/og-cover.png">
+  <meta name="twitter:image:alt" content="暖纸色背景上写着「把想法，做成有回响的数字体验」，右侧是一颗写着 stay curious 的橙色星球。">
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/manrope/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/instrument-serif/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var theme = null;
+      try { theme = localStorage.getItem('lc-theme'); } catch (error) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      root.dataset.theme = theme;
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "刘超",
+      "alternateName": "Liu Chao",
+      "url": "https://liuchao0712.github.io/whatcanisay/",
+      "sameAs": ["https://github.com/liuchao0712"],
+      "jobTitle": "好奇的创造者"
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <svg class="svg-sprite" aria-hidden="true" width="0" height="0" focusable="false">
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="M12 1.5c.5 6.5 4 10 10.5 10.5-6.5.5-10 4-10.5 10.5C11.5 16 8 12.5 1.5 12 8 11.5 11.5 8 12 1.5Z"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.5 14.2A8.7 8.7 0 0 1 9.8 3.5 8.8 8.8 0 1 0 20.5 14.2Z"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z"/></symbol>
+    <symbol id="icon-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6.3M20 5v6h-6"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="icon-pointer" viewBox="0 0 24 24"><path d="m5 3 14 8-6 2-2 6L5 3Z"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></symbol>
+  </svg>
+
+  <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+  <div class="cursor-follower" data-cursor-follower aria-hidden="true">
+    <div class="cursor-follower__ring"><span class="cursor-follower__label"></span></div>
+  </div>
+
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="LC. 刘超 / LIU CHAO — 回到首页">
+        <span class="brand-mark">LC<span>.</span></span>
+        <span class="brand-name">刘超 / LIU CHAO</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#about" data-nav-link>关于</a>
+        <a href="#work" data-nav-link>作品</a>
+        <a href="#playground" data-nav-link>游乐场</a>
+        <a href="#contact" data-nav-link>联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="command-trigger" type="button" data-command-open>
+          <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+          <span>快捷导航</span>
+          <kbd data-shortcut-label>Ctrl K</kbd>
+        </button>
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="切换到夜间模式" title="切换明暗主题">
+          <svg class="icon theme-icon theme-icon--sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+          <svg class="icon theme-icon theme-icon--moon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+        </button>
+        <a class="header-cta" href="#contact">打个招呼 <span>↗</span></a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-nav" aria-label="移动端导航">
+      <a href="#home" data-nav-link><span>01</span>首页<em>Home</em></a>
+      <a href="#about" data-nav-link><span>02</span>关于<em>About</em></a>
+      <a href="#work" data-nav-link><span>03</span>作品<em>Work</em></a>
+      <a href="#playground" data-nav-link><span>04</span>游乐场<em>Playground</em></a>
+      <a href="#contact" data-nav-link><span>05</span>联系<em>Contact</em></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <p>保持好奇，继续创造。</p>
+      <a href="https://github.com/liuchao0712" target="_blank" rel="noopener noreferrer">在 GitHub 找到我 <span>↗</span></a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ───────────────────────────── HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker hero-anim" style="--anim-delay: 80ms">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>HELLO, I'M LIUCHAO</span>
+            <span class="hero-kicker__sep" aria-hidden="true">/</span>
+            <span class="hero-kicker__cn">你好，我是刘超</span>
+          </p>
+
+          <h1 class="hero-title" id="hero-title" aria-label="把想法，做成有回响的数字体验。">
+            <span class="title-line" aria-hidden="true">
+              <span class="title-line__inner" style="--line-index: 0">把想法<span class="title-dot">，</span></span>
+            </span>
+            <span class="title-line title-line--indent" aria-hidden="true">
+              <span class="title-line__inner" style="--line-index: 1">做成<span class="title-mark">有回响<svg class="title-squiggle" viewBox="0 0 240 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C38 3 63 15 98 10S152 3 184 10s39 2 53-3"/></svg></span><svg class="title-star icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg></span>
+            </span>
+            <span class="title-line" aria-hidden="true">
+              <span class="title-line__inner" style="--line-index: 2"><span class="title-outline">的</span>数字体验<span class="title-dot">。</span></span>
+            </span>
+          </h1>
+
+          <p class="hero-lead hero-anim" style="--anim-delay: 540ms">
+            一个对世界保持好奇的创造者。用代码、设计与一点点玩心，把脑海里的问号，变成看得见、摸得着的体验。
+          </p>
+
+          <div class="hero-actions hero-anim" style="--anim-delay: 660ms">
+            <a class="btn btn--dark magnetic" href="#work" data-magnetic>
+              <span>看看我的作品</span>
+              <span class="btn__icon"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"></use></svg></span>
+            </a>
+            <button class="btn btn--ghost" type="button" data-command-open>
+              <svg class="icon icon--fill spark-icon" aria-hidden="true"><use href="#icon-star"></use></svg>
+              <span>打开快捷导航</span>
+              <kbd data-shortcut-label>Ctrl K</kbd>
+            </button>
+          </div>
+
+          <div class="hero-meta hero-anim" style="--anim-delay: 800ms">
+            <span class="hero-status"><i aria-hidden="true"></i> OPEN TO NEW IDEAS</span>
+            <span class="hero-meta__sep" aria-hidden="true"></span>
+            <span>UTC+8 <time data-clock>10:31:00</time></span>
+            <a class="hero-scroll" href="#about">向下探索 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-art hero-anim" style="--anim-delay: 260ms" aria-hidden="true">
+          <div class="hero-stage">
+            <span class="hero-arc" data-depth="-30"></span>
+            <span class="hero-ring hero-ring--outer" data-depth="-12"></span>
+            <span class="hero-ring hero-ring--inner" data-depth="8"></span>
+
+            <div class="hero-orb" data-depth="16">
+              <span class="hero-orb__no">NO. 001 / EST. ∞</span>
+              <div class="hero-orb__text"><span>STAY</span><em>curious.</em></div>
+              <span class="hero-orb__sheen"></span>
+            </div>
+
+            <div class="hero-badge" data-depth="30">
+              <svg class="hero-badge__rotor" viewBox="0 0 130 130">
+                <defs><path id="badge-circle" d="M65,65 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+                <text><textPath href="#badge-circle" startOffset="0">OPEN TO NEW IDEAS • SAY HELLO • STAY CURIOUS • </textPath></text>
+              </svg>
+              <svg class="icon hero-badge__arrow" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </div>
+
+            <span class="hero-sticker" data-depth="36">HELLO, WORLD!</span>
+
+            <div class="hero-note" data-depth="22">
+              <span class="hero-note__dot"></span>
+              <span class="hero-note__copy"><small>正在探索 / EXPLORING</small><strong>AI × 创意表达</strong></span>
+            </div>
+
+            <svg class="icon icon--fill hero-asterisk" data-depth="-24" aria-hidden="true"><use href="#icon-star"></use></svg>
+            <svg class="hero-doodle" viewBox="0 0 130 100" data-depth="12">
+              <path d="M8 8C50 0 97 24 87 75M70 57l17 20 19-18"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────── TICKER -->
+    <div class="ticker" role="region" aria-label="关键词：好奇、设计、代码、实验、讲故事">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span>保持好奇</span><svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+          <span class="ticker__italic">stay curious</span><svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+          <span>动手创造</span><svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+          <span class="ticker__italic">keep making</span><svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+          <span>设计 × 代码 × 玩心</span><svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+          <span class="ticker__italic">play seriously</span><svg class="icon icon--fill" aria-hidden="true"><use href="#icon-star"></use></svg>
+        </div>
+        <div class="ticker__group" aria-hidden="true">
+          <span>保持好奇</span><svg class="icon icon--fill"><use href="#icon-star"></use></svg>
+          <span class="ticker__italic">stay curious</span><svg class="icon icon--fill"><use href="#icon-star"></use></svg>
+          <span>动手创造</span><svg class="icon icon--fill"><use href="#icon-star"></use></svg>
+          <span class="ticker__italic">keep making</span><svg class="icon icon--fill"><use href="#icon-star"></use></svg>
+          <span>设计 × 代码 × 玩心</span><svg class="icon icon--fill"><use href="#icon-star"></use></svg>
+          <span class="ticker__italic">play seriously</span><svg class="icon icon--fill"><use href="#icon-star"></use></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ───────────────────────────── ABOUT -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-tag"><span>01</span><i aria-hidden="true"></i><span>关于我</span><em>ABOUT</em></div>
+          <p class="section-note">SOME WORDS ABOUT ME</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-main">
+            <h2 class="about-title" id="about-title" data-reveal><span class="about-title__line">不急着给自己贴标签，</span><span class="about-title__line">先认真<span class="marker">做点东西</span>。</span></h2>
+
+            <div class="about-copy">
+              <p class="about-copy__lead" data-reveal style="--reveal-delay: 80ms">你好，我是刘超。比起漂亮的头衔，我更好奇一件事：<strong>一个念头，怎样才会变成真实可感的体验？</strong></p>
+              <p data-reveal style="--reveal-delay: 140ms">所以我写代码，也琢磨设计。会为一个排版的呼吸感反复调整，也会为了一个好玩儿的交互多试几次。这里收集的，就是我一路提问、动手、推翻、再重来的痕迹。</p>
+            </div>
+
+            <div class="about-signature" data-reveal style="--reveal-delay: 180ms">
+              <span class="about-signature__script">Stay curious.</span>
+              <span class="about-signature__line" aria-hidden="true"></span>
+              <span class="about-signature__name">刘超 / Liu Chao</span>
+            </div>
+
+            <div class="about-values" data-reveal style="--reveal-delay: 220ms">
+              <div class="value-item"><span>01</span><strong>先开始</strong><p>不等到万事俱备，先做出第一个版本。</p></div>
+              <div class="value-item"><span>02</span><strong>再打磨</strong><p>在细节里多停一会儿，让体验更顺手。</p></div>
+              <div class="value-item"><span>03</span><strong>保持玩心</strong><p>认真，但不必总是那么严肃。</p></div>
+            </div>
+          </div>
+
+          <aside class="about-side" aria-label="个人名片与近况">
+            <div class="profile-tilt" data-tilt data-tilt-max="7" data-reveal style="--reveal-delay: 100ms">
+              <div class="profile-card">
+                <div class="profile-card__top"><span>PROFILE / 001</span><span class="profile-card__online"><i aria-hidden="true"></i> ONLINE</span></div>
+                <div class="profile-art" aria-hidden="true">
+                  <span class="profile-art__sun"></span>
+                  <span class="profile-art__monogram">LC</span>
+                  <span class="profile-art__hello">HELLO!<small>很高兴认识你</small></span>
+                  <svg class="icon icon--fill profile-art__star"><use href="#icon-star"></use></svg>
+                  <span class="profile-art__caption">PORTRAIT OF A CURIOUS MIND</span>
+                </div>
+                <dl class="profile-meta">
+                  <div><dt>NAME</dt><dd>刘超 / Liu Chao</dd></div>
+                  <div><dt>ROLE</dt><dd>好奇的创造者</dd></div>
+                  <div><dt>BASE</dt><dd>UTC +8</dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div class="now-card" data-reveal style="--reveal-delay: 200ms">
+              <div class="now-card__head"><span class="now-card__title"><i aria-hidden="true"></i> NOW / 正在发生</span><span class="now-card__no">2026</span></div>
+              <ul class="now-list">
+                <li><span>正在探索</span><strong>AI × 创意表达</strong></li>
+                <li><span>正在练习</span><strong>把想法讲清楚</strong></li>
+                <li><span>正在相信</span><strong>完成比完美更重要</strong></li>
+              </ul>
+              <p class="now-card__foot">LIFE IS A PLAYGROUND. <span aria-hidden="true">✦</span></p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────── WORK -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-tag"><span>02</span><i aria-hidden="true"></i><span>精选作品</span><em>SELECTED EXPERIMENTS</em></div>
+          <p class="section-note">3 PLAYABLE PIECES / 2026</p>
+        </header>
+
+        <div class="work-intro">
+          <h2 class="work-title" id="work-title" data-reveal><span class="work-title__line">把好奇心，</span><span class="work-title__line">做成<span class="scribble-wrap">可以玩<svg viewBox="0 0 200 76" preserveAspectRatio="none" aria-hidden="true"><path d="M13 28C20 6 126 2 173 15c27 8 24 33-12 44-52 15-139 12-149-10-6-15 40-29 103-30"/></svg></span>的东西。</span></h2>
+          <div class="work-intro__aside" data-reveal style="--reveal-delay: 120ms">
+            <span class="mini-stamp" aria-hidden="true"><svg class="icon icon--fill"><use href="#icon-star"></use></svg><span>LIVE<br>EXPERIMENTS</span></span>
+            <p>三个可以直接上手的小实验。点开它们，捏一捏颜色，写一句话，或者只是看着粒子发呆。</p>
+          </div>
+        </div>
+
+        <div class="work-grid">
+          <article class="project project--flow" data-reveal>
+            <a class="project-cover project-cover--flow" href="#playground" data-tilt data-tilt-max="3.5" data-cursor-label="玩一下">
+              <canvas class="cover-flow__canvas" data-flow-preview aria-hidden="true"></canvas>
+              <div class="cover-top" aria-hidden="true"><span>01 / GENERATIVE</span><span class="cover-live"><i aria-hidden="true"></i> LIVE</span></div>
+              <div class="cover-flow__type" aria-hidden="true"><span class="cover-flow__small">ENTER THE</span><span class="cover-flow__word">Flow</span></div>
+              <span class="cover-index" aria-hidden="true">01</span>
+              <span class="cover-action">进入游乐场 <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"></use></svg></span>
+            </a>
+            <div class="project-info">
+              <div class="project-info__head"><h3>心流 <em>Flow</em></h3><span>INTERACTIVE / 2026</span></div>
+              <p>一团会呼吸的粒子，在噪声与引力之间自由游走。移动指针，或者轻轻点一下——它会回应你。</p>
+              <ul class="project-tags" aria-label="项目标签"><li>Canvas 2D</li><li>生成艺术</li><li>可交互</li></ul>
+            </div>
+          </article>
+
+          <article class="project project--spectrum" data-reveal style="--reveal-delay: 120ms">
+            <button class="project-cover project-cover--spectrum" type="button" data-dialog-open="spectrum-dialog" data-tilt data-tilt-max="3.5" data-cursor-label="调颜色">
+              <div class="spectrum-cover__bg" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="cover-top" aria-hidden="true"><span>02 / COLOR TOOL</span><span>OPEN TOOL ↗</span></div>
+              <div class="cover-spectrum__type" aria-hidden="true"><span>mix your</span><em>Spectrum</em></div>
+              <div class="cover-palette" aria-hidden="true"><i></i><i></i><i></i><span>3 colors · ∞ moods</span></div>
+              <span class="cover-action">打开调色实验 <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></span>
+            </button>
+            <div class="project-info">
+              <div class="project-info__head"><h3>色谱 <em>Spectrum</em></h3><span>COLOR / 2026</span></div>
+              <p>挑三颗颜色，换一种构图，把当下说不清的情绪，调成一段可以带走的 CSS。</p>
+              <ul class="project-tags" aria-label="项目标签"><li>Color Tool</li><li>视觉实验</li><li>可复制</li></ul>
+            </div>
+          </article>
+
+          <article class="project project--type" data-reveal>
+            <button class="project-cover project-cover--type" type="button" data-dialog-open="type-dialog" data-tilt data-tilt-max="2.6" data-cursor-label="写一句">
+              <div class="cover-top" aria-hidden="true"><span>03 / TYPOGRAPHY</span><span>EDIT &amp; PLAY ↗</span></div>
+              <span class="type-cover__rule type-cover__rule--v" aria-hidden="true"></span>
+              <span class="type-cover__rule type-cover__rule--h" aria-hidden="true"></span>
+              <div class="type-cover__hanzi" aria-hidden="true"><span>字</span><span>间</span></div>
+              <div class="type-cover__sample" aria-hidden="true"><span class="type-cover__aa">Aa</span><span class="type-cover__note">字有<br>语气。</span></div>
+              <span class="type-cover__tape" aria-hidden="true">WRITE / TYPE / FEEL</span>
+              <div class="type-cover__stamp" aria-hidden="true"><svg class="icon icon--fill"><use href="#icon-star"></use></svg><span>可编辑<br>可好玩</span></div>
+              <span class="cover-action">打开排印实验 <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></span>
+            </button>
+            <div class="project-info project-info--wide">
+              <div class="project-info__head"><h3>字间 <em>Type Space</em></h3><span>TYPOGRAPHY / 2026</span></div>
+              <p>写下一句话，为它挑一种字体情绪。同样的文字，换一副面貌，就有了不一样的语气。</p>
+              <ul class="project-tags" aria-label="项目标签"><li>Typography</li><li>海报工具</li><li>实时编辑</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────── PLAYGROUND -->
+    <section class="playground" id="playground" aria-labelledby="playground-title">
+      <div class="container">
+        <header class="section-head section-head--dark" data-reveal>
+          <div class="section-tag"><span>03</span><i aria-hidden="true"></i><span>灵感游乐场</span><em>PLAYGROUND</em></div>
+          <p class="section-note">EXPERIMENT NO. 01 / FLOW</p>
+        </header>
+
+        <div class="playground-intro">
+          <div class="playground-heading" data-reveal>
+            <p class="eyebrow eyebrow--dark">GENERATIVE ART · 可交互</p>
+            <h2 id="playground-title">让灵感，<br><em>flow</em> 起来。</h2>
+          </div>
+          <div class="playground-side" data-reveal style="--reveal-delay: 120ms">
+            <p>这是一片属于粒子的夜空。移动鼠标或手指，轻轻搅动它们；点一下，看看会发生什么。没有标准答案，玩得开心就好。</p>
+            <div class="flow-controls">
+              <div class="flow-palettes">
+                <span class="control-label">情绪配色 / COLOR</span>
+                <div class="palette-row" role="group" aria-label="选择粒子配色">
+                  <button class="swatch is-active" type="button" data-flow-palette="ember" aria-label="余烬配色：橙、金黄、酸橙" aria-pressed="true"><i style="--a:#ff7a45;--b:#ffd166;--c:#d7ff4a"></i></button>
+                  <button class="swatch" type="button" data-flow-palette="neon" aria-label="霓虹配色：青、紫、粉" aria-pressed="false"><i style="--a:#45d7ff;--b:#7c5cff;--c:#ff6ad5"></i></button>
+                  <button class="swatch" type="button" data-flow-palette="moon" aria-label="月白配色：暖白、雾蓝、珊瑚" aria-pressed="false"><i style="--a:#f4efe4;--b:#a7b8ff;--c:#ff9a78"></i></button>
+                  <span class="palette-current" data-flow-palette-name>余烬 / Ember</span>
+                </div>
+              </div>
+              <div class="flow-buttons">
+                <button class="pill-btn" type="button" data-flow-toggle>
+                  <svg class="icon flow-icon-pause" aria-hidden="true"><use href="#icon-pause"></use></svg>
+                  <svg class="icon flow-icon-play" aria-hidden="true"><use href="#icon-play"></use></svg>
+                  <span data-flow-toggle-label>暂停</span>
+                </button>
+                <button class="pill-btn" type="button" data-flow-reset>
+                  <svg class="icon" aria-hidden="true"><use href="#icon-refresh"></use></svg>
+                  <span>重新开始</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flow-stage" data-reveal>
+          <canvas id="flow-canvas" role="img" aria-label="可交互粒子流场：移动鼠标或手指搅动发光粒子，点击或轻触产生粒子爆发。可使用上方按钮切换配色、暂停或重新开始。">一片可交互的发光粒子流场，请使用支持 Canvas 的浏览器查看。</canvas>
+          <div class="flow-stage__hud flow-stage__hud--tl"><span>FLOW FIELD</span><span>/ 001</span></div>
+          <div class="flow-stage__hud flow-stage__hud--tr"><i class="flow-status-dot" aria-hidden="true"></i><span data-flow-status>FLOWING</span></div>
+          <div class="flow-stage__hud flow-stage__hud--bl">NOISE × GRAVITY × YOU</div>
+          <div class="flow-stage__hud flow-stage__hud--br">CANVAS 2D / 2026</div>
+          <div class="flow-hint" data-flow-hint>
+            <span class="flow-hint__mouse" aria-hidden="true"><i></i></span>
+            <span>移动或轻点，搅动这片星云</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────── CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-marquee" aria-hidden="true">
+        <div class="contact-marquee__track">
+          <div class="contact-marquee__group"><span>HAVE AN IDEA?</span><em>一起做点有意思的事</em><span>SAY HELLO</span><em>保持好奇</em><span>HAVE AN IDEA?</span><em>一起做点有意思的事</em><span>SAY HELLO</span><em>保持好奇</em></div>
+          <div class="contact-marquee__group"><span>HAVE AN IDEA?</span><em>一起做点有意思的事</em><span>SAY HELLO</span><em>保持好奇</em><span>HAVE AN IDEA?</span><em>一起做点有意思的事</em><span>SAY HELLO</span><em>保持好奇</em></div>
+        </div>
+      </div>
+
+      <div class="container contact-inner">
+        <header class="section-head section-head--contact" data-reveal>
+          <div class="section-tag"><span>04</span><i aria-hidden="true"></i><span>联系我</span><em>SAY HELLO</em></div>
+          <p class="section-note">THE BEST IDEAS START WITH A HELLO</p>
+        </header>
+
+        <div class="contact-main">
+          <p class="contact-kicker" data-reveal>有一个有趣的想法，或者只是想打个招呼？</p>
+          <h2 class="contact-title" id="contact-title" data-reveal style="--reveal-delay: 70ms"><span class="contact-title__line">一起做点</span><span class="contact-title__line"><span class="contact-outline">有意思</span>的事吧。</span></h2>
+          <div class="contact-actions" data-reveal style="--reveal-delay: 150ms">
+            <a class="btn btn--contact magnetic" href="https://github.com/liuchao0712" target="_blank" rel="noopener noreferrer" data-magnetic data-cursor-label="SAY HI">
+              <span>来 GitHub 打个招呼</span>
+              <span class="btn__icon"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></span>
+            </a>
+            <button class="btn btn--contact-ghost" type="button" data-copy-link>
+              <svg class="icon" aria-hidden="true"><use href="#icon-copy"></use></svg>
+              <span>复制本页链接</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-deco" aria-hidden="true">
+          <svg class="contact-deco__star"><use href="#icon-star"></use></svg>
+          <span class="contact-deco__round">OPEN TO<br>GOOD IDEAS</span>
+        </div>
+
+        <footer class="site-footer">
+          <div class="site-footer__top">
+            <a class="footer-brand" href="#home" aria-label="LC. — 回到首页">LC<span>.</span></a>
+            <p>用好奇心与代码手工制作。<br>愿你也保持好奇，继续创造。</p>
+            <nav class="footer-nav" aria-label="页脚导航">
+              <a href="#about">关于</a>
+              <a href="#work">作品</a>
+              <a href="#playground">游乐场</a>
+              <a href="https://github.com/liuchao0712" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </nav>
+            <a class="back-to-top" href="#home"><span>回到顶部</span><i aria-hidden="true"><svg class="icon"><use href="#icon-arrow-up"></use></svg></i></a>
+          </div>
+          <div class="site-footer__bottom">
+            <span>© 2026 LIU CHAO. ALL CURIOUS.</span>
+            <span>DESIGNED &amp; BUILT WITH CURIOSITY</span>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ───────────────────────────── DIALOG: SPECTRUM -->
+  <dialog class="experiment-dialog" id="spectrum-dialog" aria-labelledby="spectrum-dialog-title">
+    <div class="dialog-panel">
+      <header class="dialog-head">
+        <div>
+          <p class="dialog-kicker">EXPERIMENT 02 / COLOR TOOL</p>
+          <h2 id="spectrum-dialog-title">色谱 <em>Spectrum</em></h2>
+        </div>
+        <button class="dialog-close" type="button" data-dialog-close aria-label="关闭色谱实验"><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button>
+      </header>
+
+      <div class="spectrum-layout">
+        <div class="spectrum-preview" data-spectrum-preview>
+          <span class="spectrum-preview__label">LIVE GRADIENT / 实时预览</span>
+          <div class="spectrum-preview__type" aria-hidden="true"><span>feel</span><em>the color.</em></div>
+          <span class="spectrum-preview__meta">SPECTRUM / NO. 02</span>
+        </div>
+
+        <div class="spectrum-controls">
+          <p class="dialog-desc">挑三颗颜色，换一种构图，把当下说不清的情绪，调成一段可以带走的 CSS。</p>
+
+          <div class="color-row" aria-label="调整三种颜色">
+            <label class="color-control"><span>颜色 01</span><input type="color" data-spectrum-color="0" value="#ff5a36"><output data-spectrum-hex="0">#FF5A36</output></label>
+            <label class="color-control"><span>颜色 02</span><input type="color" data-spectrum-color="1" value="#ffcc4d"><output data-spectrum-hex="1">#FFCC4D</output></label>
+            <label class="color-control"><span>颜色 03</span><input type="color" data-spectrum-color="2" value="#d7ff4a"><output data-spectrum-hex="2">#D7FF4A</output></label>
+          </div>
+
+          <fieldset class="control-block">
+            <legend>构图 <span>LAYOUT</span></legend>
+            <div class="segmented">
+              <button type="button" data-spectrum-layout="bloom" aria-pressed="true">初绽 <small>Bloom</small></button>
+              <button type="button" data-spectrum-layout="drift" aria-pressed="false">漂流 <small>Drift</small></button>
+              <button type="button" data-spectrum-layout="halo" aria-pressed="false">光晕 <small>Halo</small></button>
+            </div>
+          </fieldset>
+
+          <div class="dialog-actions">
+            <button class="mini-btn mini-btn--solid" type="button" data-spectrum-shuffle><svg class="icon" aria-hidden="true"><use href="#icon-refresh"></use></svg><span>换组配色</span></button>
+            <button class="mini-btn" type="button" data-spectrum-copy><svg class="icon" aria-hidden="true"><use href="#icon-copy"></use></svg><span data-copy-label>复制 CSS</span></button>
+          </div>
+
+          <pre class="code-box" aria-label="当前渐变的 CSS 代码"><code data-spectrum-code></code></pre>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ───────────────────────────── DIALOG: TYPE SPACE -->
+  <dialog class="experiment-dialog" id="type-dialog" aria-labelledby="type-dialog-title">
+    <div class="dialog-panel">
+      <header class="dialog-head">
+        <div>
+          <p class="dialog-kicker">EXPERIMENT 03 / TYPE TOOL</p>
+          <h2 id="type-dialog-title">字间 <em>Type Space</em></h2>
+        </div>
+        <button class="dialog-close" type="button" data-dialog-close aria-label="关闭字间实验"><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button>
+      </header>
+
+      <div class="type-layout">
+        <div class="type-preview" data-type-preview data-style="song" data-length="md">
+          <div class="type-preview__top"><span>TYPE SPACE / VOL. 03</span><span>LIVE POSTER</span></div>
+          <p class="type-preview__text" data-type-output>保持好奇，继续创造。</p>
+          <div class="type-preview__foot"><span>LIU CHAO / 2026</span><span data-type-count>10 CHARACTERS</span></div>
+          <span class="type-preview__shape" aria-hidden="true"></span>
+        </div>
+
+        <div class="type-controls">
+          <p class="dialog-desc">写下一句话，再为它挑一种字体情绪。每一次改动，都会实时出现在左边的海报里。</p>
+
+          <label class="type-field" for="type-input">
+            <span>写下你的句子 <small>最多 40 个字</small></span>
+            <textarea id="type-input" data-type-input maxlength="40" rows="2" spellcheck="false">保持好奇，继续创造。</textarea>
+          </label>
+
+          <fieldset class="control-block">
+            <legend>字体情绪 <span>MOOD</span></legend>
+            <div class="segmented segmented--mood">
+              <button type="button" data-type-style="song" aria-pressed="true">宋韵 <small>Song</small></button>
+              <button type="button" data-type-style="modern" aria-pressed="false">现代 <small>Modern</small></button>
+              <button type="button" data-type-style="editorial" aria-pressed="false">杂志 <small>Editorial</small></button>
+            </div>
+          </fieldset>
+
+          <div class="dialog-actions">
+            <button class="mini-btn mini-btn--solid" type="button" data-type-shuffle><svg class="icon" aria-hidden="true"><use href="#icon-refresh"></use></svg><span>换一句灵感</span></button>
+          </div>
+          <p class="dialog-footnote">小提示：换一种字体，也是在换一种说话的语气。</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ───────────────────────────── DIALOG: COMMAND PALETTE -->
+  <dialog class="command-dialog" id="command-dialog" aria-labelledby="command-title">
+    <div class="command-panel">
+      <h2 class="sr-only" id="command-title">快捷导航</h2>
+      <div class="command-search">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+        <input id="command-input" type="search" placeholder="搜索页面、实验或操作…" aria-label="搜索快捷命令" autocomplete="off" spellcheck="false">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="command-body">
+        <p class="command-caption">快速前往 / JUMP TO</p>
+        <ul class="command-list" id="command-list">
+          <li><button class="command-item" type="button" data-command="go-home" data-keywords="home 首页 开始 hero 顶部"><span class="command-no">01</span><span class="command-label">回到首页</span><span class="command-hint" aria-hidden="true">↖</span></button></li>
+          <li><button class="command-item" type="button" data-command="go-about" data-keywords="about 关于 介绍 关于我 me"><span class="command-no">02</span><span class="command-label">认识一下我</span><span class="command-hint" aria-hidden="true">↘</span></button></li>
+          <li><button class="command-item" type="button" data-command="go-work" data-keywords="work 作品 项目 实验 portfolio"><span class="command-no">03</span><span class="command-label">看看精选作品</span><span class="command-hint" aria-hidden="true">↘</span></button></li>
+          <li><button class="command-item" type="button" data-command="go-playground" data-keywords="playground 游乐场 flow 心流 粒子 玩"><span class="command-no">04</span><span class="command-label">去游乐场玩粒子</span><span class="command-hint" aria-hidden="true">↘</span></button></li>
+          <li><button class="command-item" type="button" data-command="go-contact" data-keywords="contact 联系 打招呼 你好 hello"><span class="command-no">05</span><span class="command-label">和我打个招呼</span><span class="command-hint" aria-hidden="true">↘</span></button></li>
+          <li><button class="command-item" type="button" data-command="open-spectrum" data-keywords="spectrum 色谱 颜色 渐变 调色 color css"><span class="command-no">06</span><span class="command-label">打开「色谱」调色实验</span><span class="command-hint" aria-hidden="true">✦</span></button></li>
+          <li><button class="command-item" type="button" data-command="open-type" data-keywords="type 字间 字体 海报 文字 typography"><span class="command-no">07</span><span class="command-label">打开「字间」排印实验</span><span class="command-hint" aria-hidden="true">✦</span></button></li>
+          <li><button class="command-item" type="button" data-command="toggle-theme" data-keywords="theme 主题 明暗 深色 浅色 夜间 日间 dark light"><span class="command-no">08</span><span class="command-label">切换明暗主题</span><span class="command-hint" aria-hidden="true">◐</span></button></li>
+          <li><button class="command-item" type="button" data-command="copy-link" data-keywords="copy share 复制 分享 链接 url"><span class="command-no">09</span><span class="command-label">复制本页链接</span><span class="command-hint" aria-hidden="true">⧉</span></button></li>
+          <li><button class="command-item" type="button" data-command="open-github" data-keywords="github 社交 主页 代码 profile"><span class="command-no">10</span><span class="command-label">去 GitHub 逛逛</span><span class="command-hint" aria-hidden="true">↗</span></button></li>
+        </ul>
+        <p class="command-empty" data-command-empty hidden>没有找到对应的命令，换个关键词试试？</p>
+      </div>
+      <div class="command-foot" aria-hidden="true">
+        <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+        <span><kbd>Enter</kbd> 打开</span>
+        <span><kbd>Esc</kbd> 关闭</span>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast></div>
+
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>

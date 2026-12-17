@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liuchao0712.github.io/whatcanisay/sitemap.xml
